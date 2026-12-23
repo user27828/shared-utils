@@ -30,8 +30,8 @@
     "@user27828/shared-utils": "workspace:*"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "concurrently": "^10.0.7",
+    "@types/node": "^26.6.12",
+    "concurrently": "^10.1.0",
     "typescript": "^6.0.3"
   }
 }
